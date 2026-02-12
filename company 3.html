@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Job Booking Form</title>
+
+<style>
+body{
+    font-family:Arial;
+    font-weight:bold;
+    text-align:center;
+    background:linear-gradient(to right,#36d1dc,#5b86e5);
+}
+
+h1{
+    color:white;
+    letter-spacing:2px;
+}
+
+form{
+    background:white;
+    display:inline-block;
+    padding:25px;
+    border-radius:15px;
+    margin-top:30px;
+}
+
+input, select{
+    width:230px;
+    padding:8px;
+    margin:8px;
+    text-align:center;
+}
+
+button{
+    padding:10px 30px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+#success{
+    display:none;
+    margin-top:20px;
+    color:green;
+    font-size:18px;
+}
+</style>
+
+<script>
+function showMessage(){
+    document.getElementById("success").style.display="block";
+    return false; // stops page refresh
+}
+</script>
+
+</head>
+<body>
+
+<h1>JOB BOOKING FORM</h1>
+
+<form onsubmit="return showMessage()">
+    <input type="text" placeholder="Full Name" required><br>
+    <input type="email" placeholder="Email" required><br>
+
+    <select required>
+        <option>Select Job Role</option>
+        <option>Developer</option>
+        <option>Designer</option>
+        <option>Tester</option>
+    </select><br>
+
+    <button type="submit">SUBMIT</button>
+</form>
+
+<p id="success">✅ Job Booked Successfully!</p>
+
+</body>
+</html>
+
+
+
